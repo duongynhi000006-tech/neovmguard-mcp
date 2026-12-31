@@ -1,0 +1,26 @@
+{
+  "name": "neovmguard-mcp",
+  "version": "1.0.0",
+  "description": "Offline Neo N3 NEF3, Base58Check ScriptHash, WitnessScope, Built-in Oracle, NEP-17 & Polyglot Smart Contract Security Verifier + Stateless MCP Server (MIT)",
+  "license": "MIT",
+  "type": "module",
+  "author": "Nguyen Quang Huy <duongynhi000005@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/duongynhi000006-tech/neovmguard-mcp"
+  },
+  "bin": {
+    "neovmguard-mcp": "./bin/neovmguard_cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/test_neovmguard_suite.mjs",
+    "self-test": "node bin/neovmguard_cli.mjs --self-test",
+    "verify-stage": "node bin/neovmguard_cli.mjs --verify-stage",
+    "build-pdf": "node tools/build_proposal_pdf.mjs",
+    "check-pdf": "node tools/build_proposal_pdf.mjs --check"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {}
+}

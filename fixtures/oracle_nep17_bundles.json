@@ -1,0 +1,48 @@
+{
+  "compliant": {
+    "synthetic_calibration_fixture": true,
+    "oracle": {
+      "verifies_oracle_caller": true,
+      "checked_calling_hash": "0xfe924b7cfe89ddd271abaf7210a80a7e11178758",
+      "jsonpath_filter": "$.data.usd_rate",
+      "gas_for_response_datoshi": "25000000",
+      "checks_response_code_success": true,
+      "expected_response_code": 0,
+      "validates_request_nonce": true
+    },
+    "nep17": {
+      "verifies_calling_script_hash": true,
+      "allowed_asset_hashes": [
+        "0xd2a4cff31913016155e38e474a2c06d08be276cf"
+      ]
+    },
+    "external_call": {
+      "target_is_native_or_pinned": false,
+      "call_flags": 5,
+      "mutates_state_after_external_call": false,
+      "has_reentrancy_storage_lock": true
+    }
+  },
+  "broken": {
+    "synthetic_calibration_fixture": true,
+    "oracle": {
+      "verifies_oracle_caller": false,
+      "checked_calling_hash": "0x11223344556677889900aabbccddeeff00112233",
+      "jsonpath_filter": "$..*",
+      "gas_for_response_datoshi": "5000000",
+      "checks_response_code_success": false,
+      "expected_response_code": 16,
+      "validates_request_nonce": false
+    },
+    "nep17": {
+      "verifies_calling_script_hash": false,
+      "allowed_asset_hashes": []
+    },
+    "external_call": {
+      "target_is_native_or_pinned": false,
+      "call_flags": 15,
+      "mutates_state_after_external_call": true,
+      "has_reentrancy_storage_lock": false
+    }
+  }
+}

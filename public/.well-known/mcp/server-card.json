@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "name": "neovmguard-mcp",
+  "version": "1.0.0",
+  "description": "Offline-first Neo N3 NEF3 container, Base58Check 0x35 address, WitnessScope signer, Built-in Oracle, NEP-17 callback, and polyglot C#/Python-Boa/Go/TS smart contract security verifier (34 deterministic rules, OASIS SARIF 2.1.0, MIT).",
+  "license": "MIT",
+  "homepage": "https://neovmguard-mcp.pages.dev",
+  "repository": "https://github.com/duongynhi000006-tech/neovmguard-mcp",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://neovmguard-mcp.pages.dev/mcp",
+    "health_endpoint": "https://neovmguard-mcp.pages.dev/health",
+    "protocol_version": "2024-11-05",
+    "authentication": "none",
+    "stateless": true
+  },
+  "rules_summary": {
+    "total": 34,
+    "nef": 6,
+    "witness": 6,
+    "oracle_nep17": 6,
+    "static_code": 16
+  },
+  "tools": [
+    {
+      "name": "verify_neo_nef_manifest",
+      "description": "Verify Neo N3 Base58Check 0x35 addresses, NEF3 container 0x3346454E magic & Hash256 checksum, manifest permissions/trusts, update governance, and NEP-17/11/24 ABI parity (NEF-01..06)."
+    },
+    {
+      "name": "verify_neo_witness_tx",
+      "description": "Verify Neo N3 dBFT 2.0 transaction signers, WitnessScope bitmasks (Global/CustomContracts/WitnessRules), BigInt GAS datoshi fees, validUntilBlock bounds, CheckWitness sender binding, and CheckSig verification script hashes (WIT-01..06)."
+    },
+    {
+      "name": "verify_neo_oracle_nep17",
+      "description": "Verify Neo N3 Built-in Oracle callback caller authentication (OracleContract.Hash), JSONPath filter and >=0.1 GAS response fee, OracleResponseCode/nonce replay checks, onNEP17Payment asset allowlists, CallFlags least-privilege, and reentrancy protection (ORA-01..06)."
+    },
+    {
+      "name": "audit_neo_contract_source",
+      "description": "Comment-stripped polyglot static security auditor (C# neo-devpack-dotnet, Python neo3-boa, Go neo-go, TypeScript neon-js) covering NEO-01..16 with optional OASIS SARIF 2.1.0 output."
+    },
+    {
+      "name": "list_neovmguard_rules",
+      "description": "List all 34 deterministic NeoVMGuard-MCP rules, Neo N3 interop syscall hashes, and synthetic calibration provenance metadata."
+    }
+  ]
+}

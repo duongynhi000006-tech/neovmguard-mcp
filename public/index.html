@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NeoVMGuard-MCP v1.0.0 - Offline Neo N3 Security Verifier &amp; Stateless MCP Server</title>
+  <style>
+    :root { --bg: #081515; --card: #0e2221; --ink: #e8f5f0; --muted: #9bc0b5; --accent: #00d084; --border: #1e423d; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.55; }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 32px 20px 56px; }
+    header { background: linear-gradient(135deg, #0b2420, #071313); border: 1px solid var(--border); border-top: 4px solid var(--accent); border-radius: 10px; padding: 26px 28px; margin-bottom: 22px; }
+    h1 { margin: 0 0 8px; font-size: 28px; color: #ffffff; letter-spacing: -0.02em; }
+    .sub { color: var(--accent); font-weight: 600; font-size: 15px; margin: 0 0 12px; }
+    .meta { color: var(--muted); font-size: 13px; margin: 0; }
+    .pills { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+    .pill { background: #0c2b24; border: 1px solid var(--border); color: var(--ink); padding: 6px 12px; border-radius: 6px; font-size: 12px; text-decoration: none; font-weight: 600; }
+    .pill.primary { background: var(--accent); color: #052016; border-color: var(--accent); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-bottom: 22px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 16px 18px; }
+    .card h2 { margin: 0 0 6px; font-size: 15px; color: var(--accent); }
+    .card p { margin: 0; font-size: 13px; color: var(--muted); }
+    section { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 20px 22px; margin-bottom: 18px; }
+    section h2 { margin: 0 0 12px; font-size: 17px; color: #ffffff; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border); }
+    th { color: var(--accent); font-weight: 600; }
+    code { background: #071313; border: 1px solid var(--border); padding: 2px 6px; border-radius: 4px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: #b9f5dc; }
+    pre { background: #071313; border: 1px solid var(--border); padding: 12px 14px; border-radius: 6px; overflow-x: auto; font-size: 12px; color: #c7f7e3; }
+    footer { text-align: center; color: var(--muted); font-size: 12px; margin-top: 26px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>NeoVMGuard-MCP v1.0.0</h1>
+      <p class="sub">Offline Neo N3 NEF3, Base58Check 0x35, WitnessScope, Built-in Oracle &amp; NEP-17 Security Verifier</p>
+      <p class="meta">Proposal for Neo Foundation General Grants ($30,000 USD / 6 Months | $15,000 USD 3-Month Pilot) &middot; MIT License &middot; 0 Runtime Dependencies &middot; Dual-Runtime Bit-Exact JS + Python</p>
+      <div class="pills">
+        <a class="pill primary" href="/NeoVMGuard_MCP_Neo_Foundation_30k_Proposal.pdf">1-Page Executive Proposal PDF</a>
+        <a class="pill" href="/health">GET /health</a>
+        <a class="pill" href="/.well-known/mcp/server-card.json">MCP Server Card</a>
+        <a class="pill" href="https://github.com/duongynhi000006-tech/neovmguard-mcp">GitHub Repository (MIT)</a>
+      </div>
+    </header>
+
+    <div class="grid">
+      <div class="card">
+        <h2>34 Deterministic Rules</h2>
+        <p>6 NEF3/Manifest (NEF-01..06) + 6 WitnessScope/dBFT 2.0 (WIT-01..06) + 6 Oracle/NEP-17 (ORA-01..06) + 16 Polyglot Static Code (NEO-01..16).</p>
+      </div>
+      <div class="card">
+        <h2>Real Neo N3 Crypto</h2>
+        <p>Pure Web-Standard FIPS 180-4 SHA-256, ISO RIPEMD-160, Hash160/Hash256, Base58Check 0x35, NEF3 0x3346454E checksum, and Interop Syscall hashes.</p>
+      </div>
+      <div class="card">
+        <h2>Stateless Edge MCP (5 Tools)</h2>
+        <p>Zero node: or Buffer dependencies on Cloudflare Pages Functions. Fail-closed 64 KiB payload cap, strict CSP, and zero telemetry.</p>
+      </div>
+      <div class="card">
+        <h2>Honest Synthetic Provenance</h2>
+        <p>All v1.0.0 calibration bundles are explicitly flagged synthetic_calibration_fixture: true (zero live mainnet broadcasts).</p>
+      </div>
+    </div>
+
+    <section>
+      <h2>5 Stateless MCP Tools (POST /mcp - JSON-RPC 2.0)</h2>
+      <table>
+        <thead>
+          <tr><th>Tool Name</th><th>Scope</th><th>Protocol Invariants Verified</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><code>verify_neo_nef_manifest</code></td><td>NEF-01..06 (6)</td><td>Base58Check 0x35 address, NEF3 0x3346454E magic &amp; Hash256 checksum, wildcard permissions/trusts, update quorum, NEP-17 ABI parity</td></tr>
+          <tr><td><code>verify_neo_witness_tx</code></td><td>WIT-01..06 (6)</td><td>WitnessScope.Global (0x80), CustomContracts/Groups allowlists, BigInt GAS datoshi &amp; validUntilBlock &lt;= 5760, CheckWitness binding, CheckSig Hash160</td></tr>
+          <tr><td><code>verify_neo_oracle_nep17</code></td><td>ORA-01..06 (6)</td><td>CallingScriptHash == OracleContract.Hash (0xfe924b7c...), JSONPath &amp; &gt;=0.1 GAS fee, Success/nonce checks, onNEP17Payment allowlist, CallFlags, reentrancy</td></tr>
+          <tr><td><code>audit_neo_contract_source</code></td><td>NEO-01..16 (16)</td><td>Comment-stripped C# (neo-devpack-dotnet), Python (neo3-boa), Go (neo-go), TypeScript (neon-js) static auditor + OASIS SARIF 2.1.0</td></tr>
+          <tr><td><code>list_neovmguard_rules</code></td><td>All 34 Rules</td><td>Complete rule catalog, Neo N3 native contract hashes, and interop syscall hashes</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Quick JSON-RPC 2.0 Smoke Call</h2>
+      <pre>curl -sS -X POST https://neovmguard-mcp.pages.dev/mcp \
+  -H "Content-Type: application/json" \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/list","params":{}}'</pre>
+    </section>
+
+    <footer>
+      NeoVMGuard-MCP v1.0.0 &middot; Applicant: Nguyen Quang Huy (duongynhi000005@gmail.com) &middot; MIT License &middot; 0 Scripts &middot; 0 Telemetry
+    </footer>
+  </div>
+</body>
+</html>

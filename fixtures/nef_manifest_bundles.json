@@ -1,0 +1,114 @@
+{
+  "compliant": {
+    "synthetic_calibration_fixture": true,
+    "deployer_address": "NYFGcW4oLUUkui5UnTEjiow5BYCwgoGXQx",
+    "contract_hash": "0x3a4b5c6d7e8f90112233445566778899aabbccdd",
+    "nef_hex": "4e4546336e656f766d67756172642d666978747572652d312e302e30000000000000000000000000000000000000000000000000000000000000000000000000000000003668747470733a2f2f6769746875622e636f6d2f64756f6e67796e68693030303030362d746563682f6e656f766d67756172642d6d63700001cf76e28bd0062c4a478ee35561011319f3cfa4d2087472616e736665720400010f0000021140cf27cda3",
+    "upgrade_governance": {
+      "mutable_update_enabled": true,
+      "destroy_enabled": false,
+      "multisig_threshold": 3,
+      "timelock_blocks": 5760
+    },
+    "manifest": {
+      "name": "SyntheticVaultToken",
+      "supportedstandards": [
+        "NEP-17"
+      ],
+      "permissions": [
+        {
+          "contract": "0xd2a4cff31913016155e38e474a2c06d08be276cf",
+          "methods": [
+            "transfer",
+            "balanceOf"
+          ]
+        }
+      ],
+      "trusts": [],
+      "abi": {
+        "methods": [
+          {
+            "name": "symbol",
+            "parameters": []
+          },
+          {
+            "name": "decimals",
+            "parameters": []
+          },
+          {
+            "name": "totalSupply",
+            "parameters": []
+          },
+          {
+            "name": "balanceOf",
+            "parameters": [
+              {
+                "name": "account",
+                "type": "Hash160"
+              }
+            ]
+          },
+          {
+            "name": "transfer",
+            "parameters": [
+              {
+                "name": "from",
+                "type": "Hash160"
+              },
+              {
+                "name": "to",
+                "type": "Hash160"
+              },
+              {
+                "name": "amount",
+                "type": "Integer"
+              },
+              {
+                "name": "data",
+                "type": "Any"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "broken": {
+    "synthetic_calibration_fixture": true,
+    "deployer_address": "NBadChecksumAddress111111111111111",
+    "contract_hash": "0x0000000000000000000000000000000000000000",
+    "nef_hex": "4e4546336e656f766d67756172642d666978747572652d312e302e30000000000000000000000000000000000000000000000000000000000000000000000000000000003668747470733a2f2f6769746875622e636f6d2f64756f6e67796e68693030303030362d746563682f6e656f766d67756172642d6d63700001cf76e28bd0062c4a478ee35561011319f3cfa4d2087472616e736665720400010f0000021140cf27cd5c",
+    "upgrade_governance": {
+      "mutable_update_enabled": true,
+      "destroy_enabled": true,
+      "multisig_threshold": 1,
+      "timelock_blocks": 0
+    },
+    "manifest": {
+      "name": "BrokenWildcardContract",
+      "supportedstandards": [
+        "NEP-17"
+      ],
+      "permissions": [
+        {
+          "contract": "*",
+          "methods": "*"
+        }
+      ],
+      "trusts": "*",
+      "abi": {
+        "methods": [
+          {
+            "name": "transfer",
+            "parameters": [
+              {
+                "name": "to",
+                "type": "Hash160"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

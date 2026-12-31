@@ -1,0 +1,66 @@
+{
+  "compliant": {
+    "synthetic_calibration_fixture": true,
+    "current_block_height": 6200000,
+    "valid_until_block": 6200480,
+    "system_fee_datoshi": "15000000",
+    "network_fee_datoshi": "2500000",
+    "authorization_check": {
+      "check_witness_invoked": true,
+      "tx_sender": "0x95afe8258bfa97e8a33c7d0b9224381bb0f54787",
+      "from_account": "0x95afe8258bfa97e8a33c7d0b9224381bb0f54787",
+      "check_witness_target": "0x95afe8258bfa97e8a33c7d0b9224381bb0f54787"
+    },
+    "signers": [
+      {
+        "account": "0x95afe8258bfa97e8a33c7d0b9224381bb0f54787",
+        "scope_mask": 17,
+        "scopes": [
+          "CalledByEntry",
+          "CustomContracts"
+        ],
+        "allowed_contracts": [
+          "0xd2a4cff31913016155e38e474a2c06d08be276cf"
+        ],
+        "verification_script_hex": "0c2102a1b2c3d4e5f60718293a4b5c6d7e8f90a1b2c3d4e5f60718293a4b5c6d7e8f904156e7b327"
+      }
+    ]
+  },
+  "broken": {
+    "synthetic_calibration_fixture": true,
+    "current_block_height": 6200000,
+    "valid_until_block": 6210000,
+    "system_fee_datoshi": "9900000000",
+    "network_fee_datoshi": "2500000",
+    "authorization_check": {
+      "check_witness_invoked": true,
+      "tx_sender": "0x11223344556677889900aabbccddeeff00112233",
+      "from_account": "0x95afe8258bfa97e8a33c7d0b9224381bb0f54787",
+      "check_witness_target": "0x11223344556677889900aabbccddeeff00112233"
+    },
+    "signers": [
+      {
+        "account": "0x11223344556677889900aabbccddeeff00112233",
+        "scope_mask": 208,
+        "scopes": [
+          "Global",
+          "CustomContracts",
+          "WitnessRules"
+        ],
+        "allowed_contracts": [
+          "0x0000000000000000000000000000000000000000"
+        ],
+        "rules": [
+          {
+            "action": "Allow",
+            "condition": {
+              "type": "Boolean",
+              "expression": true
+            }
+          }
+        ],
+        "verification_script_hex": "0c2102a1b2c3d4e5f60718293a4b5c6d7e8f90a1b2c3d4e5f60718293a4b5c6d7e8f904156e7b327"
+      }
+    ]
+  }
+}

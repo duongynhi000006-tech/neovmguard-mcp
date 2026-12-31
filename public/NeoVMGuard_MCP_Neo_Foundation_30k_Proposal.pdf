@@ -1,0 +1,109 @@
+%PDF-1.4
+%NeoVMGuard-MCP-Pure-ASCII
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 6650 >>
+stream
+0.04 0.11 0.11 rg
+0 696 612 96 re f
+0.00 0.80 0.52 rg
+0 692 612 4 re f
+1 1 1 rg
+BT /F2 17 Tf 44 756 Td (NeoVMGuard-MCP v1.0.0) Tj ET
+0.32 0.94 0.70 rg
+BT /F2 9.2 Tf 44 739 Td (Offline Neo N3 NEF3, Base58Check 0x35, WitnessScope, Built-in Oracle & NEP-17 Security Verifier) Tj ET
+0.88 0.94 0.92 rg
+BT /F1 8.1 Tf 44 722 Td (Neo Foundation General Grants Proposal  |  $30,000 USD / 6 Months \($15,000 USD 3-Month Pilot\)  |  0% Equity) Tj ET
+BT /F1 7.9 Tf 44 708 Td (Applicant: Nguyen Quang Huy \(Vietnam, Solo / Legal Entity Optional\)  |  MIT  |  github.com/duongynhi000006-tech/neovmguard-mcp) Tj ET
+0.92 0.98 0.95 rg
+44 658 524 24 re f
+0.05 0.62 0.42 RG 0.6 w
+44 658 524 24 re S
+0.04 0.24 0.16 rg
+BT /F2 7.8 Tf 52 667 Td (Live Demo: https://neovmguard-mcp.pages.dev \(/health, /mcp\)  |  34 Rules \(6 NEF + 6 WIT + 6 ORA + 16 NEO\)  |  0 Deps) Tj ET
+0.03 0.44 0.29 rg
+BT /F2 9.9 Tf 44 640 Td (1. Team & Project Introduction: Why NeoVMGuard-MCP Complements Neo N3 Tooling) Tj ET
+0.55 0.84 0.72 RG 0.6 w
+44 636 m 568 636 l S
+0.11 0.15 0.18 rg
+BT /F1 8.3 Tf 44 624.5 Td (Applicant: Nguyen Quang Huy \(independent security engineer, Vietnam; legal entity optional per Neo) Tj ET
+BT /F1 8.3 Tf 44 613.9 Td (General Grants guidelines; contact: duongynhi000005@gmail.com\). Existing Neo N3 compilers) Tj ET
+BT /F1 8.3 Tf 44 603.3 Td (\(neo-devpack-dotnet, neo3-boa, neow3j, neo-go\) compile source into NEF3 bytecode and manifests, but none) Tj ET
+BT /F1 8.3 Tf 44 592.6999999999999 Td (provide a unified cross-language security gate for WitnessScope.Global drain risks, unauthenticated) Tj ET
+BT /F1 8.3 Tf 44 582.0999999999999 Td (onOracleResponse / onNEP17Payment callbacks, CallFlags.All escalation, negative NEP-17 BigInteger) Tj ET
+BT /F1 8.3 Tf 44 571.4999999999999 Td (transfers, or manifest wildcard permissions.) Tj ET
+BT /F1 8.3 Tf 44 558.4999999999999 Td (NeoVMGuard-MCP directly advances Neo Foundation's High-Priority General Grants tracks \(Developer) Tj ET
+BT /F1 8.3 Tf 44 547.8999999999999 Td (Environments, Node API Service, Smart Contract Library, and Built-in Oracle Solution\) via an) Tj ET
+BT /F1 8.3 Tf 44 537.2999999999998 Td (MIT-licensed, zero-dependency CLI, OASIS SARIF 2.1.0 CI engine, and stateless MCP server.) Tj ET
+0.03 0.44 0.29 rg
+BT /F2 9.9 Tf 44 519.7999999999998 Td (2. Working v1.0.0 Architecture \(Dual-Runtime Bit-Exact JS + Python, 34 Rules\)) Tj ET
+0.55 0.84 0.72 RG 0.6 w
+44 515.7999999999998 m 568 515.7999999999998 l S
+0.11 0.15 0.18 rg
+BT /F1 8.3 Tf 44 504.29999999999984 Td (Already built and verified offline across 34 deterministic rules on explicitly labeled synthetic) Tj ET
+BT /F1 8.3 Tf 44 493.6999999999998 Td (calibration fixtures \(not live Neo N3 mainnet broadcasts\), with bit-exact parity between pure) Tj ET
+BT /F1 8.3 Tf 44 483.0999999999998 Td (Web-Standard JS ESM \(0 Buffer/node: deps\) and pure Python 3.10+ stdlib:) Tj ET
+BT /F1 8.1 Tf 50 470.0999999999998 Td (- NEF3 & Manifest Engine \(NEF-01..06\): Pure-JS/Python FIPS 180-4 SHA-256 + RIPEMD-160 +) Tj ET
+BT /F1 8.1 Tf 50 459.8999999999998 Td (  Hash160/Hash256, Neo N3 Base58Check \(0x35\) decoder, NEF3 magic \(0x3346454E\) & 4-byte checksum) Tj ET
+BT /F1 8.1 Tf 50 449.6999999999998 Td (  validator, wildcard permission/trusts blocker, update quorum, and NEP-17 ABI parity.) Tj ET
+BT /F1 8.1 Tf 50 438.09999999999985 Td (- WitnessScope & dBFT 2.0 Signer Guard \(WIT-01..06\): Flags WitnessScope.Global \(0x80\), empty) Tj ET
+BT /F1 8.1 Tf 50 427.89999999999986 Td (  CustomContracts/CustomGroups, BigInt GAS datoshi caps & validUntilBlock > 5760, tx.Sender spoofing,) Tj ET
+BT /F1 8.1 Tf 50 417.6999999999999 Td (  unconditional Allow Boolean\(true\) rules, and CheckSig Hash160 mismatches.) Tj ET
+BT /F1 8.1 Tf 50 406.0999999999999 Td (- Built-in Oracle & NEP-17 Callback Guard \(ORA-01..06\): Enforces CallingScriptHash ==) Tj ET
+BT /F1 8.1 Tf 50 395.8999999999999 Td (  OracleContract.Hash \(0xfe924b7c...\), bounded JSONPath & >=0.1 GAS response fee,) Tj ET
+BT /F1 8.1 Tf 50 385.69999999999993 Td (  OracleResponseCode.Success/nonce checks, onNEP17Payment asset allowlists, CallFlags least-privilege,) Tj ET
+BT /F1 8.1 Tf 50 375.49999999999994 Td (  and reentrancy locks.) Tj ET
+BT /F1 8.1 Tf 50 363.9 Td (- Polyglot Static Auditor \(NEO-01..16\): Comment-stripped \(//, /* */, #, docstrings; 0 FP\) C#/Boa/Go/TS) Tj ET
+BT /F1 8.1 Tf 50 353.7 Td (  scanner with OASIS SARIF 2.1.0 and 5 stateless MCP tools \(verify_neo_nef_manifest,) Tj ET
+BT /F1 8.1 Tf 50 343.5 Td (  verify_neo_witness_tx, verify_neo_oracle_nep17, audit_neo_contract_source, list_neovmguard_rules\).) Tj ET
+0.03 0.44 0.29 rg
+BT /F2 9.9 Tf 44 327.40000000000003 Td (3. 6-Month Milestone Roadmap, Budget \($30,000 USD | $15,000 3-Month Pilot\) & Risks) Tj ET
+0.55 0.84 0.72 RG 0.6 w
+44 323.40000000000003 m 568 323.40000000000003 l S
+0.11 0.15 0.18 rg
+BT /F1 8.1 Tf 50 311.90000000000003 Td (- M1 \(Months 1-2, $10,000\): Full NeoVM bytecode disassembler for NEF3 static opcode checks \(SYSCALL) Tj ET
+BT /F1 8.1 Tf 50 301.70000000000005 Td (  interop whitelisting, stack overflow, reentrant CALLT\), expanded C#/neo3-boa/neow3j/neo-go AST rules) Tj ET
+BT /F1 8.1 Tf 50 291.50000000000006 Td (  \(NEO-17..26\), and reusable GitHub Actions SARIF 2.1.0 CI workflow.) Tj ET
+BT /F1 8.1 Tf 50 279.9000000000001 Td (- M2 \(Months 3-4, $10,000\): Neo-Express local devnet replay harness testing live WitnessScope,) Tj ET
+BT /F1 8.1 Tf 50 269.7000000000001 Td (  Built-in Oracle, and NEP-17 callback exploits across 25 public Neo N3 repositories, with public) Tj ET
+BT /F1 8.1 Tf 50 259.5000000000001 Td (  benchmark report and upstream security PRs.) Tj ET
+BT /F1 8.1 Tf 50 247.90000000000012 Td (- M3 \(Months 5-6, $10,000\): Hardened NEP-17/NEP-11/Oracle reusable smart contract library templates) Tj ET
+BT /F1 8.1 Tf 50 237.70000000000013 Td (  \(C# & Boa\), zero-telemetry npm/PyPI CLI packages, IDE/MCP developer guides, and Node RPC) Tj ET
+BT /F1 8.1 Tf 50 227.50000000000014 Td (  pre-broadcast policy guard.) Tj ET
+BT /F1 8.1 Tf 50 215.90000000000015 Td (- Risks & Mitigations: \(1\) False positives across 4 Neo N3 languages -> mitigated by comment-stripped) Tj ET
+BT /F1 8.1 Tf 50 205.70000000000016 Td (  AST parsers + <2% FP target on 25 public repos; \(2\) Protocol upgrades \(Neo N3 hardforks\) ->) Tj ET
+BT /F1 8.1 Tf 50 195.50000000000017 Td (  mitigated by table-driven interop/manifest schema & $0/mo stateless CF Pages ops.) Tj ET
+0.55 0.84 0.72 RG 0.6 w
+44 48 m 568 48 l S
+0.28 0.36 0.34 rg
+BT /F1 7.7 Tf 44 34 Td (NeoVMGuard-MCP v1.0.0  |  Nguyen Quang Huy \(duongynhi000005@gmail.com\)  |  https://neovmguard-mcp.pages.dev  |  Page 1 of 1) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000036 00000 n 
+0000000085 00000 n 
+0000000142 00000 n 
+0000000278 00000 n 
+0000000375 00000 n 
+0000000477 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+7178
+%%EOF
